@@ -1,0 +1,105 @@
+.payments-page{
+    padding:35px;
+    background:rgba(255,255,255,.90);
+    min-height:calc(100vh - 80px);
+    margin:20px;
+    border-radius:15px;
+    backdrop-filter:blur(6px);
+}
+
+/* Header */
+
+.payments-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.payments-header h2{
+    font-size:32px;
+    color:#111827;
+    margin:0;
+}
+
+.payments-header p{
+    color:#6b7280;
+    margin-top:6px;
+    font-size:15px;
+}
+
+/* Table */
+
+.payments-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.payments-table thead{
+    background:linear-gradient(90deg,#4F46E5,#2563EB);
+}
+
+.payments-table th{
+    color:#fff;
+    padding:16px;
+    text-align:left;
+    font-size:15px;
+}
+
+.payments-table td{
+    padding:15px;
+    border-bottom:1px solid #e5e7eb;
+    color:#374151;
+}
+
+.payments-table tbody tr{
+    transition:.3s;
+}
+
+.payments-table tbody tr:hover{
+    background:#eef4ff;
+}
+
+/* Amount */
+
+.payments-table td:nth-child(4){
+    color:#059669;
+    font-weight:bold;
+}
+
+/* Status */
+
+.payments-table td:nth-child(6){
+    color:#2563eb;
+    font-weight:bold;
+}
+
+/* No Data */
+
+.no-data{
+    text-align:center;
+    padding:30px;
+    color:#6b7280;
+    font-size:18px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .payments-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .payments-table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}

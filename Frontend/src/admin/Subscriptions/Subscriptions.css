@@ -1,0 +1,296 @@
+/* =========================
+   SUBSCRIPTIONS PAGE
+========================= */
+
+.subscriptions-page {
+
+    padding: 35px;
+
+    background: rgba(255, 255, 255, 0.90);
+
+    min-height: calc(100vh - 80px);
+
+    border-radius: 15px;
+
+    margin: 20px;
+
+    backdrop-filter: blur(6px);
+
+    animation: fadeIn 0.8s ease-in-out;
+
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.subscriptions-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+
+}
+
+
+.subscriptions-header h2 {
+
+    font-size: 32px;
+
+    color: #111827;
+
+    margin: 0;
+
+}
+
+
+.subscriptions-header p {
+
+    color: #6b7280;
+
+    margin-top: 6px;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.subscriptions-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: #ffffff;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+.subscriptions-table thead {
+
+    background:
+        linear-gradient(
+            90deg,
+            #4f46e5,
+            #2563eb
+        );
+
+}
+
+
+.subscriptions-table th {
+
+    color: #ffffff;
+
+    padding: 16px;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================
+   TABLE DATA
+========================= */
+
+.subscriptions-table td {
+
+    padding: 16px;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    color: #374151;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================
+   ROW HOVER
+========================= */
+
+.subscriptions-table tbody tr {
+
+    transition: 0.3s ease;
+
+}
+
+
+.subscriptions-table tbody tr:hover {
+
+    background: #eef4ff;
+
+    transform: scale(1.01);
+
+}
+
+
+/* =========================
+   SUBSCRIPTION ID
+========================= */
+
+.subscriptions-table td:first-child {
+
+    font-weight: 700;
+
+    color: #4f46e5;
+
+}
+
+
+/* =========================
+   USER NAME
+========================= */
+
+.subscriptions-table td:nth-child(2) {
+
+    font-weight: 600;
+
+}
+
+
+/* =========================
+   PLAN NAME
+========================= */
+
+.subscriptions-table td:nth-child(3) {
+
+    font-weight: 600;
+
+    color: #2563eb;
+
+}
+
+
+/* =========================
+   DATE
+========================= */
+
+.subscriptions-table td:nth-child(4),
+.subscriptions-table td:nth-child(5) {
+
+    color: #059669;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.subscriptions-table td:nth-child(6) {
+
+    font-weight: 700;
+
+}
+
+
+/* Active status */
+
+.subscriptions-table td:nth-child(6) {
+
+    color: #15803d;
+
+}
+
+
+/* =========================
+   NO DATA
+========================= */
+
+.no-data {
+
+    text-align: center;
+
+    padding: 30px !important;
+
+    color: #6b7280 !important;
+
+    font-size: 18px;
+
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .subscriptions-page {
+
+        padding: 20px;
+
+        margin: 10px;
+
+        overflow-x: auto;
+
+    }
+
+
+    .subscriptions-header h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .subscriptions-table {
+
+        min-width: 800px;
+
+    }
+
+}

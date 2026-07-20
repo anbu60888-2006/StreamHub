@@ -1,0 +1,233 @@
+.topbar{
+
+    height:80px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.topbar h2{
+
+    margin:0;
+
+    color:#0f172a;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+.topbar p{
+
+    margin-top:6px;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}/* =========================
+   ADMIN TOPBAR
+========================= */
+
+.topbar {
+
+    height: 80px;
+
+    background: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 35px;
+
+    box-shadow:
+
+        0 2px 10px
+
+        rgba(0, 0, 0, 0.08);
+
+    position: relative;
+
+    z-index: 100;
+
+}
+
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.navbar-left {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+.topbar h2 {
+
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+}
+
+
+.topbar p {
+
+    margin: 6px 0 0;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.navbar-right {
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+
+.navbar-logout-btn {
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #ef4444,
+
+            #dc2626
+
+        );
+
+    color: white;
+
+    border: none;
+
+    padding: 10px 18px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+
+}
+
+
+.navbar-logout-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+
+        0 6px 15px
+
+        rgba(239, 68, 68, 0.30);
+
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+    .topbar {
+
+        padding: 0 25px;
+
+    }
+
+
+    .topbar h2 {
+
+        font-size: 23px;
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .topbar {
+
+        height: auto;
+
+        min-height: 75px;
+
+        padding: 15px 18px;
+
+        gap: 15px;
+
+    }
+
+
+    .topbar h2 {
+
+        font-size: 18px;
+
+    }
+
+
+    .topbar p {
+
+        font-size: 12px;
+
+    }
+
+
+    .navbar-logout-btn {
+
+        padding: 8px 12px;
+
+        font-size: 12px;
+
+    }
+
+}
