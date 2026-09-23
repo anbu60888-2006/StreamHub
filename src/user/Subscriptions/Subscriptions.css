@@ -1,0 +1,448 @@
+/* =========================
+   SUBSCRIPTIONS PAGE
+========================= */
+
+.subscriptions-page {
+
+    padding: 35px;
+
+    animation:
+        fadeIn
+        0.8s
+        ease-in-out;
+
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.subscriptions-page h2 {
+
+    margin-bottom: 25px;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: #1f2937;
+
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.subscriptions-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.08);
+
+    animation:
+        tableAppear
+        0.7s
+        ease
+        forwards;
+
+}
+
+
+/* =========================
+   TABLE HEADER
+========================= */
+
+.subscriptions-table thead {
+
+    background:
+        linear-gradient(
+            135deg,
+            #4f46e5,
+            #6366f1
+        );
+
+    color: white;
+
+}
+
+
+.subscriptions-table th {
+
+    padding: 17px;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================
+   TABLE DATA
+========================= */
+
+.subscriptions-table td {
+
+    padding: 17px;
+
+    border-bottom:
+        1px solid #eee;
+
+    color: #444;
+
+}
+
+
+/* =========================
+   ROW HOVER
+========================= */
+
+.subscriptions-table tbody tr {
+
+    transition:
+        all
+        0.3s
+        ease;
+
+}
+
+
+.subscriptions-table tbody tr:hover {
+
+    background:
+        #f8f8ff;
+
+    transform:
+        scale(1.01);
+
+}
+
+
+/* =========================
+   ACTIVE STATUS
+========================= */
+
+.status-active {
+
+    display: inline-block;
+
+    background:
+        #dcfce7;
+
+    color:
+        #15803d;
+
+    padding:
+        6px
+        12px;
+
+    border-radius:
+        20px;
+
+    font-size:
+        13px;
+
+    font-weight:
+        bold;
+
+    animation:
+        statusPulse
+        2s
+        ease-in-out
+        infinite;
+
+}
+
+
+@keyframes statusPulse {
+
+    0% {
+
+        box-shadow:
+            0
+            0
+            0
+            rgba(22, 163, 74, 0.3);
+
+    }
+
+    50% {
+
+        box-shadow:
+            0
+            0
+            10px
+            rgba(22, 163, 74, 0.3);
+
+    }
+
+    100% {
+
+        box-shadow:
+            0
+            0
+            0
+            rgba(22, 163, 74, 0.3);
+
+    }
+
+}
+
+
+/* =========================
+   EXPIRED STATUS
+========================= */
+
+.status-expired {
+
+    display: inline-block;
+
+    background:
+        #fee2e2;
+
+    color:
+        #dc2626;
+
+    padding:
+        6px
+        12px;
+
+    border-radius:
+        20px;
+
+    font-size:
+        13px;
+
+    font-weight:
+        bold;
+
+}
+
+
+/* =========================
+   RENEW BUTTON
+========================= */
+
+.renew-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #4f46e5,
+            #7c3aed
+        );
+
+    color: white;
+
+    border: none;
+
+    padding:
+        10px
+        18px;
+
+    border-radius:
+        8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition:
+        all
+        0.3s
+        ease;
+
+}
+
+
+.renew-btn:hover {
+
+    transform:
+        translateY(-3px)
+        scale(1.04);
+
+    box-shadow:
+        0 8px 20px
+        rgba(79, 70, 229, 0.35);
+
+}
+
+
+.renew-btn:active {
+
+    transform:
+        scale(0.96);
+
+}
+
+
+/* =========================
+   PROCESSING BUTTON
+========================= */
+
+.renew-btn:disabled {
+
+    background:
+        #9ca3af;
+
+    cursor:
+        not-allowed;
+
+    transform:
+        none;
+
+    box-shadow:
+        none;
+
+    animation:
+        processingPulse
+        1.2s
+        ease-in-out
+        infinite;
+
+}
+
+
+@keyframes processingPulse {
+
+    0% {
+
+        opacity:
+            0.6;
+
+    }
+
+    50% {
+
+        opacity:
+            1;
+
+    }
+
+    100% {
+
+        opacity:
+            0.6;
+
+    }
+
+}
+
+
+/* =========================
+   LOADING
+========================= */
+
+.subscriptions-page h3 {
+
+    color:
+        #666;
+
+}
+
+
+/* =========================
+   PAGE ANIMATION
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(20px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =========================
+   TABLE ANIMATION
+========================= */
+
+@keyframes tableAppear {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(30px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .subscriptions-page {
+
+        padding:
+            20px;
+
+        overflow-x:
+            auto;
+
+    }
+
+
+    .subscriptions-page h2 {
+
+        font-size:
+            23px;
+
+    }
+
+
+    .subscriptions-table {
+
+        min-width:
+            700px;
+
+    }
+
+}

@@ -1,0 +1,119 @@
+/* =========================================
+   AI FLOATING BUTTON
+========================================= */
+
+.ai-floating-button {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    height: 54px;
+
+    padding: 0 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: linear-gradient(
+        135deg,
+        #0891b2,
+        #2563eb,
+        #4f46e5
+    );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    z-index: 9999;
+
+    box-shadow:
+        0 8px 25px rgba(37, 99, 235, 0.40);
+
+    transition: all 0.25s ease;
+
+    animation: aiFloat 2.5s ease-in-out infinite;
+}
+
+
+/* Robot Icon */
+
+.ai-floating-button svg {
+    font-size: 20px;
+}
+
+
+/* Hover */
+
+.ai-floating-button:hover {
+
+    transform: translateY(-4px) scale(1.03);
+
+    box-shadow:
+        0 12px 30px rgba(37, 99, 235, 0.55);
+}
+
+
+/* Click */
+
+.ai-floating-button:active {
+
+    transform: scale(0.97);
+
+}
+
+
+/* Glow Animation */
+
+@keyframes aiFloat {
+
+    0%,
+    100% {
+        box-shadow:
+            0 8px 25px rgba(37, 99, 235, 0.40);
+    }
+
+    50% {
+        box-shadow:
+            0 8px 32px rgba(79, 70, 229, 0.65);
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .ai-floating-button {
+
+        right: 15px;
+
+        bottom: 15px;
+
+        height: 50px;
+
+        padding: 0 17px;
+
+        font-size: 13px;
+    }
+
+    .ai-floating-button svg {
+        font-size: 18px;
+    }
+}

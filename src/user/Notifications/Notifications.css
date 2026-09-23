@@ -1,0 +1,131 @@
+/* =========================
+   NOTIFICATIONS PAGE
+========================= */
+
+.notifications-page {
+    padding: 30px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.notifications-page h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+
+/* =========================
+   TABLE
+========================= */
+
+.notifications-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.notifications-table th {
+    padding: 18px;
+    background: linear-gradient(
+        135deg,
+        #4f46e5,
+        #6366f1
+    );
+    color: white;
+    text-align: center;
+}
+
+
+/* =========================
+   CELLS
+========================= */
+
+.notifications-table td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+
+/* =========================
+   ROW
+========================= */
+
+.notifications-table tbody tr {
+    transition: 0.3s ease;
+}
+
+
+/* UNREAD */
+
+.notification-unread {
+    background: #eef2ff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+
+/* READ */
+
+.notification-read {
+    background: white;
+    color: #6b7280;
+    cursor: default;
+}
+
+
+/* HOVER UNREAD */
+
+.notification-unread:hover {
+    background: #dbeafe;
+    transform: scale(1.01);
+}
+
+
+/* STATUS */
+
+.notification-unread td:last-child {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+
+.notification-read td:last-child {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+
+/* LAST ROW */
+
+.notifications-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .notifications-page {
+        padding: 15px;
+    }
+
+    .notifications-table {
+        min-width: 650px;
+    }
+
+}

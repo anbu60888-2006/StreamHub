@@ -1,0 +1,394 @@
+/* =========================================
+   AI PLAN ADVISOR PAGE
+========================================= */
+
+.ai-page {
+    margin-left: 250px;
+
+    min-height: 100vh;
+
+    padding: 35px 40px;
+
+    box-sizing: border-box;
+
+    background: #f8fafc;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.ai-header {
+    margin-bottom: 30px;
+
+    padding-top: 5px;
+}
+
+.ai-header h1 {
+    margin: 0;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    color: #0f172a;
+}
+
+.ai-header p {
+    margin: 10px 0 0;
+
+    font-size: 16px;
+
+    color: #64748b;
+}
+
+
+/* =========================================
+   MAIN AI CARD
+========================================= */
+
+.ai-card {
+    width: 100%;
+
+    max-width: 900px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    padding: 28px 30px;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+.ai-card-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+    margin-bottom: 30px;
+}
+
+.ai-icon {
+    width: 54px;
+    height: 54px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eff6ff;
+
+    border-radius: 14px;
+
+    font-size: 27px;
+}
+
+.ai-card-title h2 {
+    margin: 0;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: #0f172a;
+}
+
+.ai-card-title p {
+    margin: 6px 0 0;
+
+    font-size: 15px;
+
+    color: #64748b;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.ai-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+/* =========================================
+   INPUT + SELECT
+========================================= */
+
+.form-group input,
+.form-group select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 13px 15px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #0f172a;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #4f46e5;
+
+    box-shadow:
+        0 0 0 3px rgba(79, 70, 229, 0.10);
+}
+
+
+/* =========================================
+   BUDGET INPUT
+========================================= */
+
+.budget-input {
+    position: relative;
+
+    width: 100%;
+}
+
+.budget-input span {
+    position: absolute;
+
+    left: 15px;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #64748b;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    z-index: 1;
+}
+
+.budget-input input {
+    padding-left: 34px;
+}
+
+
+/* =========================================
+   AI BUTTON
+========================================= */
+
+.ai-button {
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 5px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.ai-button:hover {
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 16px rgba(37, 99, 235, 0.25);
+}
+
+.ai-button:disabled {
+    opacity: 0.7;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.ai-error {
+    margin-top: 20px;
+
+    padding: 14px 16px;
+
+    border-radius: 9px;
+
+    background: #fee2e2;
+
+    color: #b91c1c;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   AI RESULT
+========================================= */
+
+.ai-result {
+    margin-top: 28px;
+
+    border: 1px solid #bfdbfe;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    background: #eff6ff;
+}
+
+
+/* Result Header */
+
+.result-header {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 16px 20px;
+
+    background: #dbeafe;
+
+    border-bottom: 1px solid #bfdbfe;
+}
+
+.result-header span {
+    font-size: 22px;
+}
+
+.result-header h2 {
+    margin: 0;
+
+    font-size: 18px;
+
+    color: #1e3a8a;
+}
+
+
+/* Result Content */
+
+.result-content {
+    padding: 20px;
+
+    color: #334155;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    white-space: pre-line;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .ai-page {
+        margin-left: 220px;
+
+        padding: 25px 20px;
+    }
+
+    .ai-header h1 {
+        font-size: 26px;
+    }
+
+    .ai-card {
+        padding: 22px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .ai-page {
+        margin-left: 0;
+
+        padding: 20px;
+    }
+
+    .ai-header h1 {
+        font-size: 24px;
+    }
+
+    .ai-card-title {
+        align-items: flex-start;
+    }
+
+}

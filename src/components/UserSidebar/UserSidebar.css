@@ -1,0 +1,303 @@
+/* =========================================
+   USER SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    background: linear-gradient(
+        180deg,
+        #0f172a 0%,
+        #111827 55%,
+        #172554 100%
+    );
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.18);
+
+    z-index: 1000;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+    text-align: center;
+
+    padding-top: 58px;
+    padding-bottom: 28px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* StreamHub */
+
+.logo h2 {
+    margin: 0;
+
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+
+    font-size: 26px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 2px 8px rgba(37, 99, 235, 0.5);
+
+    line-height: 1.2;
+}
+
+
+/* Small orange/blue line */
+
+.logo h2::after {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 3px;
+
+    margin: 9px auto 0;
+
+    border-radius: 10px;
+
+    background: linear-gradient(
+        90deg,
+        #38bdf8,
+        #6366f1
+    );
+}
+
+
+/* User Panel */
+
+.logo p {
+    margin: 12px 0 0;
+
+    font-family: "Segoe UI", sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   MENU
+========================================= */
+
+.menu {
+    list-style: none;
+
+    margin: 0;
+
+    padding: 25px 12px 15px;
+
+    flex: 1;
+
+    overflow-y: auto;
+}
+
+
+/* Remove default link styling */
+
+.menu-link {
+    text-decoration: none;
+
+    color: #cbd5e1;
+
+    display: block;
+
+    margin-bottom: 6px;
+
+    border-radius: 10px;
+
+    transition: all 0.25s ease;
+}
+
+
+/* Menu item */
+
+.menu-link li {
+    list-style: none;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 13px 16px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    border-radius: 10px;
+
+    transition: all 0.25s ease;
+}
+
+
+/* Icon */
+
+.menu-link svg {
+    font-size: 17px;
+
+    min-width: 18px;
+
+    transition: transform 0.25s ease;
+}
+
+
+/* Hover */
+
+.menu-link:hover {
+    color: #ffffff;
+
+    background: rgba(59, 130, 246, 0.13);
+
+    transform: translateX(3px);
+}
+
+
+.menu-link:hover svg {
+    transform: scale(1.12);
+}
+
+
+/* Active */
+
+.menu-link.active {
+    color: #ffffff;
+
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #4f46e5
+    );
+
+    box-shadow:
+        0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+
+.menu-link.active li {
+    font-weight: 600;
+}
+
+
+/* =========================================
+   BOTTOM MENU
+========================================= */
+
+.bottom-menu {
+    padding: 15px 12px 22px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+
+/* Logout */
+
+.item.logout {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 13px 16px;
+
+    border-radius: 10px;
+
+    color: #cbd5e1;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+
+.item.logout svg {
+    font-size: 17px;
+}
+
+
+.item.logout:hover {
+    color: #ffffff;
+
+    background: rgba(239, 68, 68, 0.15);
+
+    transform: translateX(3px);
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.menu::-webkit-scrollbar {
+    width: 4px;
+}
+
+.menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.menu::-webkit-scrollbar-thumb {
+    background: #334155;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 220px;
+    }
+
+    .logo h2 {
+        font-size: 23px;
+    }
+
+    .menu-link li {
+        padding: 12px 13px;
+
+        font-size: 13px;
+    }
+}

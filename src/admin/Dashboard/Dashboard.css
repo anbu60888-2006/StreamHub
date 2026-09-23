@@ -1,0 +1,300 @@
+/* =====================================================
+   MAIN ADMIN CONTENT
+===================================================== */
+
+.admin-main-content {
+    width: calc(100% - 280px);
+
+    min-width: 0;
+
+    min-height: 100vh;
+
+    margin-left: 280px;
+
+    background: #f1f5f9;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   DASHBOARD CONTENT
+===================================================== */
+
+.dashboard-content {
+    width: 100%;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+
+    animation: dashboardAppear 0.7s ease;
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.dashboard-content h2 {
+    font-size: 28px;
+
+    margin: 0 0 8px;
+
+    color: #1f2937;
+}
+
+.dashboard-content > p {
+    color: #6b7280;
+
+    margin: 0 0 30px;
+}
+
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.card {
+    position: relative;
+
+    min-height: 180px;
+
+    padding: 28px;
+
+    border-radius: 20px;
+
+    color: white;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 10px 25px
+        rgba(0, 0, 0, 0.12);
+
+    transition: 0.35s ease;
+
+    animation:
+        cardAppear 0.7s ease forwards;
+
+    opacity: 0;
+}
+
+
+.card:hover {
+    transform:
+        translateY(-8px)
+        scale(1.02);
+
+    box-shadow:
+        0 20px 40px
+        rgba(0, 0, 0, 0.25);
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.card-icon {
+    font-size: 38px;
+
+    margin-bottom: 15px;
+}
+
+
+.card h3 {
+    margin: 0;
+
+    font-size: 17px;
+}
+
+
+.card h1 {
+    margin: 12px 0 0;
+
+    font-size: 42px;
+}
+
+
+/* =====================================================
+   COLORS
+===================================================== */
+
+.users {
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #3b82f6
+        );
+}
+
+.admins {
+    background:
+        linear-gradient(
+            135deg,
+            #7c3aed,
+            #a855f7
+        );
+}
+
+.plans {
+    background:
+        linear-gradient(
+            135deg,
+            #0891b2,
+            #06b6d4
+        );
+}
+
+.subs {
+    background:
+        linear-gradient(
+            135deg,
+            #ea580c,
+            #f97316
+        );
+}
+
+.payments {
+    background:
+        linear-gradient(
+            135deg,
+            #059669,
+            #10b981
+        );
+}
+
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+@keyframes dashboardAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(35px)
+            scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .cards {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =====================================================
+   SMALL TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .admin-main-content {
+        width: calc(100% - 230px);
+
+        margin-left: 230px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+    }
+
+    .card {
+        min-height: 150px;
+
+        padding: 22px;
+    }
+
+    .card h1 {
+        font-size: 36px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .admin-main-content {
+        width: calc(100% - 70px);
+
+        margin-left: 70px;
+    }
+
+}

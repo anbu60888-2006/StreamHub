@@ -1,0 +1,381 @@
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.admin-main-content {
+    width: calc(100% - 280px);
+
+    min-width: 0;
+
+    min-height: 100vh;
+
+    margin-left: 280px;
+
+    background: #f1f5f9;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   USERS PAGE
+===================================================== */
+
+.users-page {
+    width: 100%;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+
+    /* PAGE ENTER ANIMATION */
+    animation: pageSlideUp 0.65s ease-out;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.users-header {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin-bottom: 30px;
+
+    box-sizing: border-box;
+}
+
+
+.users-title {
+    min-width: 0;
+}
+
+
+.users-title h2 {
+    margin: 0;
+
+    font-size: 32px;
+
+    color: #0f172a;
+
+    white-space: nowrap;
+}
+
+
+.users-title p {
+    margin: 8px 0 0;
+
+    color: #64748b;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   SEARCH
+===================================================== */
+
+.search-box {
+    width: 280px;
+
+    min-width: 220px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 10px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+        0 4px 12px
+        rgba(0, 0, 0, 0.05);
+}
+
+
+.search-box svg {
+    color: #64748b;
+
+    flex-shrink: 0;
+}
+
+
+.search-box input {
+    width: 100%;
+
+    min-width: 0;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 15px;
+
+    background: transparent;
+}
+
+
+/* =====================================================
+   TABLE WRAPPER
+===================================================== */
+
+.users-table-wrapper {
+    width: 100%;
+
+    max-width: 100%;
+
+    overflow-x: auto;
+
+    overflow-y: hidden;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(15, 23, 42, 0.08);
+
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.users-table {
+    width: 100%;
+
+    min-width: 700px;
+
+    border-collapse: collapse;
+
+    table-layout: auto;
+}
+
+
+.users-table thead {
+    background:
+        linear-gradient(
+            90deg,
+            #4f46e5,
+            #2563eb
+        );
+}
+
+
+.users-table th {
+    padding: 18px;
+
+    color: #ffffff;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+.users-table td {
+    padding: 18px;
+
+    color: #475569;
+
+    font-size: 15px;
+
+    border-bottom:
+        1px solid #e2e8f0;
+
+    white-space: nowrap;
+}
+
+
+.users-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+/* =====================================================
+   DELETE BUTTON
+===================================================== */
+
+.delete-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #ef4444;
+
+    color: white;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+.loading-container {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 80px 20px;
+
+    box-sizing: border-box;
+}
+
+
+.loading {
+    color: #475569;
+}
+
+
+/* =====================================================
+   NO DATA
+===================================================== */
+
+.no-data {
+    text-align: center !important;
+
+    padding: 40px !important;
+
+    color: #64748b !important;
+}
+
+
+/* =====================================================
+   PAGE ANIMATION
+===================================================== */
+
+@keyframes pageSlideUp {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(70px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .admin-main-content {
+        width: calc(100% - 230px);
+
+        margin-left: 230px;
+    }
+
+    .users-page {
+        padding: 25px;
+    }
+
+    .users-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+
+        max-width: 400px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .admin-main-content {
+        width: calc(100% - 70px);
+
+        margin-left: 70px;
+    }
+
+    .users-page {
+        padding: 18px;
+    }
+
+    .users-title h2 {
+        font-size: 24px;
+    }
+
+    .users-title p {
+        font-size: 14px;
+    }
+
+    .users-table-wrapper {
+        border-radius: 10px;
+    }
+
+    .users-table th,
+    .users-table td {
+        padding: 14px;
+    }
+
+}

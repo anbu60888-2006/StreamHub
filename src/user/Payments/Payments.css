@@ -1,0 +1,500 @@
+/* =====================================================
+   PAYMENT HISTORY PAGE
+===================================================== */
+
+
+.payments-page {
+
+    padding: 30px;
+
+    animation:
+        pageAppear
+        0.6s
+        ease;
+
+}
+
+
+@keyframes pageAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+
+.payments-title {
+
+    margin-bottom: 25px;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+    color: #1f2937;
+
+}
+
+
+/* =====================================================
+   TABLE CONTAINER
+===================================================== */
+
+
+.payments-table-container {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    background: white;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 8px 30px
+        rgba(0, 0, 0, 0.10);
+
+    animation:
+        tableAppear
+        0.7s
+        ease;
+
+}
+
+
+@keyframes tableAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px)
+            scale(0.98);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+
+.payments-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 700px;
+
+}
+
+
+/* =====================================================
+   TABLE HEADER
+===================================================== */
+
+
+.payments-table thead {
+
+    background:
+
+        linear-gradient(
+
+            135deg,
+
+            #4f46e5,
+
+            #2563eb
+
+        );
+
+}
+
+
+.payments-table th {
+
+    padding: 20px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    text-align: center;
+
+}
+
+
+/* =====================================================
+   TABLE ROW
+===================================================== */
+
+
+.payments-table tbody tr {
+
+    transition:
+        all
+        0.3s
+        ease;
+
+}
+
+
+/* ROW HOVER ANIMATION */
+
+
+.payments-table tbody tr:hover {
+
+    background:
+        #f0f4ff;
+
+    transform:
+        scale(1.01);
+
+    box-shadow:
+
+        0 5px 15px
+        rgba(79, 70, 229, 0.15);
+
+}
+
+
+/* =====================================================
+   TABLE DATA
+===================================================== */
+
+
+.payments-table td {
+
+    padding: 20px;
+
+    text-align: center;
+
+    border-bottom:
+        1px solid
+        #e5e7eb;
+
+    color:
+        #374151;
+
+    font-size: 16px;
+
+}
+
+
+/* LAST ROW */
+
+
+.payments-table tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+/* =====================================================
+   PAYMENT ID
+===================================================== */
+
+
+.payment-id {
+
+    font-weight: 700;
+
+    color:
+        #4f46e5;
+
+}
+
+
+/* =====================================================
+   PLAN NAME
+===================================================== */
+
+
+.plan-name {
+
+    font-weight: 600;
+
+    color:
+        #374151;
+
+}
+
+
+/* =====================================================
+   AMOUNT
+===================================================== */
+
+
+.payment-amount {
+
+    font-weight: 700;
+
+    color:
+        #111827;
+
+}
+
+
+/* =====================================================
+   PAYMENT DATE
+===================================================== */
+
+
+.payment-date {
+
+    color:
+        #059669;
+
+    font-weight: 700;
+
+}
+
+
+/* =====================================================
+   SUCCESS STATUS
+===================================================== */
+
+
+.status-success {
+
+    display: inline-block;
+
+    padding:
+        7px
+        16px;
+
+    border-radius: 20px;
+
+    background:
+        #dcfce7;
+
+    color:
+        #15803d;
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+    animation:
+        statusAppear
+        0.5s
+        ease;
+
+}
+
+
+/* =====================================================
+   FAILED STATUS
+===================================================== */
+
+
+.status-failed {
+
+    display: inline-block;
+
+    padding:
+        7px
+        16px;
+
+    border-radius: 20px;
+
+    background:
+        #fee2e2;
+
+    color:
+        #dc2626;
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================================
+   STATUS ANIMATION
+===================================================== */
+
+
+@keyframes statusAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.7);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+
+/* =====================================================
+   LOADING
+===================================================== */
+
+
+.payment-loading {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 80px;
+
+    color:
+        #6b7280;
+
+}
+
+
+.payment-spinner {
+
+    width: 50px;
+
+    height: 50px;
+
+    border-radius: 50%;
+
+    border:
+        5px solid
+        #e5e7eb;
+
+    border-top:
+        5px solid
+        #4f46e5;
+
+    animation:
+        paymentSpin
+        1s
+        linear
+        infinite;
+
+}
+
+
+@keyframes paymentSpin {
+
+    from {
+
+        transform:
+            rotate(0deg);
+
+    }
+
+    to {
+
+        transform:
+            rotate(360deg);
+
+    }
+
+}
+
+
+/* =====================================================
+   NO PAYMENT
+===================================================== */
+
+
+.no-payment {
+
+    padding: 40px !important;
+
+    color:
+        #6b7280 !important;
+
+    font-weight: 600;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+
+@media (max-width: 768px) {
+
+
+    .payments-page {
+
+        padding: 15px;
+
+    }
+
+
+    .payments-title {
+
+        font-size: 25px;
+
+    }
+
+
+    .payments-table-container {
+
+        overflow-x: auto;
+
+    }
+
+
+    .payments-table {
+
+        min-width: 700px;
+
+    }
+
+
+}
